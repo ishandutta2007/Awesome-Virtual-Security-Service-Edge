@@ -72,88 +72,88 @@ The global Security Service Edge (SSE) market is valued at over **$6.5 billion**
 
 ## 🔓 Open-Source GitHub Projects
 
-- **[Caddy](https://github.com/caddyserver/caddy)** [![GitHub stars](https://img.shields.io/github/stars/caddyserver/caddy?style=social&color=white)](https://github.com/caddyserver/caddy/stargazers)  
+- **[Caddy](https://github.com/caddyserver/caddy)** [![GitHub_Stars](https://img.shields.io/github/stars/caddyserver/caddy?style=social&color=white)](https://github.com/caddyserver/caddy/stargazers)  
   Extensible, cloud-native edge reverse proxy and web server with automatic HTTPS/TLS, mTLS, and identity-aware access plugins.
 
-- **[Traefik](https://github.com/traefik/traefik)** [![GitHub stars](https://img.shields.io/github/stars/traefik/traefik?style=social&color=white)](https://github.com/traefik/traefik/stargazers)  
+- **[Traefik](https://github.com/traefik/traefik)** [![GitHub_Stars](https://img.shields.io/github/stars/traefik/traefik?style=social&color=white)](https://github.com/traefik/traefik/stargazers)  
   Modern cloud-native application proxy and edge router featuring dynamic service discovery, Let's Encrypt automation, and ForwardAuth middleware.
 
-- **[Pi-hole](https://github.com/pi-hole/pi-hole)** [![GitHub stars](https://img.shields.io/github/stars/pi-hole/pi-hole?style=social&color=white)](https://github.com/pi-hole/pi-hole/stargazers)  
+- **[Pi-hole](https://github.com/pi-hole/pi-hole)** [![GitHub_Stars](https://img.shields.io/github/stars/pi-hole/pi-hole?style=social&color=white)](https://github.com/pi-hole/pi-hole/stargazers)  
   Self-hosted DNS-layer security sinkhole for network-wide threat feed blocking, ad/tracker filtering, and split-horizon DNS.
 
-- **[mitmproxy](https://github.com/mitmproxy/mitmproxy)** [![GitHub stars](https://img.shields.io/github/stars/mitmproxy/mitmproxy?style=social&color=white)](https://github.com/mitmproxy/mitmproxy/stargazers)  
+- **[mitmproxy](https://github.com/mitmproxy/mitmproxy)** [![GitHub_Stars](https://img.shields.io/github/stars/mitmproxy/mitmproxy?style=social&color=white)](https://github.com/mitmproxy/mitmproxy/stargazers)  
   Interactive, scriptable open-source TLS-capable intercepting HTTP/HTTPS proxy useful for custom Secure Web Gateway inspection and traffic policy enforcement.
 
-- **[AdGuard Home](https://github.com/AdguardTeam/AdGuardHome)** [![GitHub stars](https://img.shields.io/github/stars/AdguardTeam/AdGuardHome?style=social&color=white)](https://github.com/AdguardTeam/AdGuardHome/stargazers)  
+- **[AdGuard Home](https://github.com/AdguardTeam/AdGuardHome)** [![GitHub_Stars](https://img.shields.io/github/stars/AdguardTeam/AdGuardHome?style=social&color=white)](https://github.com/AdguardTeam/AdGuardHome/stargazers)  
   Network-wide DNS-over-HTTPS (DoH) and DNS-over-TLS (DoT) security gateway with customizable blocklists and client-level access policies.
 
-- **[Envoy Proxy](https://github.com/envoyproxy/envoy)** [![GitHub stars](https://img.shields.io/github/stars/envoyproxy/envoy?style=social&color=white)](https://github.com/envoyproxy/envoy/stargazers)  
+- **[Envoy Proxy](https://github.com/envoyproxy/envoy)** [![GitHub_Stars](https://img.shields.io/github/stars/envoyproxy/envoy?style=social&color=white)](https://github.com/envoyproxy/envoy/stargazers)  
   CNCF cloud-native L7 edge and service proxy supporting mTLS, OIDC/JWT external authorization, rate limiting, and dynamic virtual edge routing.
 
-- **[Headscale](https://github.com/juanfont/headscale)** [![GitHub stars](https://img.shields.io/github/stars/juanfont/headscale?style=social&color=white)](https://github.com/juanfont/headscale/stargazers)  
+- **[Headscale](https://github.com/juanfont/headscale)** [![GitHub_Stars](https://img.shields.io/github/stars/juanfont/headscale?style=social&color=white)](https://github.com/juanfont/headscale/stargazers)  
   Self-hosted, open-source implementation of the Tailscale control server enabling private mesh VPN and Zero Trust edge routing across distributed nodes.
 
-- **[Cilium](https://github.com/cilium/cilium)** [![GitHub stars](https://img.shields.io/github/stars/cilium/cilium?style=social&color=white)](https://github.com/cilium/cilium/stargazers)  
+- **[Cilium](https://github.com/cilium/cilium)** [![GitHub_Stars](https://img.shields.io/github/stars/cilium/cilium?style=social&color=white)](https://github.com/cilium/cilium/stargazers)  
   eBPF-based cloud-native networking, observability, and security mesh providing L3–L7 identity-aware Zero Trust policy enforcement and transparent encryption.
 
-- **[Teleport](https://github.com/gravitational/teleport)** [![GitHub stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
+- **[Teleport](https://github.com/gravitational/teleport)** [![GitHub_Stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
   Open-source Zero Trust infrastructure access plane securing SSH, Kubernetes, databases, and internal web applications with short-lived certificates and session recording.
 
-- **[ZeroTier](https://github.com/zerotier/ZeroTierOne)** [![GitHub stars](https://img.shields.io/github/stars/zerotier/ZeroTierOne?style=social&color=white)](https://github.com/zerotier/ZeroTierOne/stargazers)  
+- **[ZeroTier](https://github.com/zerotier/ZeroTierOne)** [![GitHub_Stars](https://img.shields.io/github/stars/zerotier/ZeroTierOne?style=social&color=white)](https://github.com/zerotier/ZeroTierOne/stargazers)  
   Software-defined virtual networking engine creating encrypted, peer-to-peer Layer 2 Ethernet mesh networks across cloud and edge infrastructure.
 
-- **[Nebula (Defined Networking)](https://github.com/slackhq/nebula)** [![GitHub stars](https://img.shields.io/github/stars/slackhq/nebula?style=social&color=white)](https://github.com/slackhq/nebula/stargazers)  
+- **[Nebula (Defined Networking)](https://github.com/slackhq/nebula)** [![GitHub_Stars](https://img.shields.io/github/stars/slackhq/nebula?style=social&color=white)](https://github.com/slackhq/nebula/stargazers)  
   Scalable open-source overlay networking tool built at Slack featuring mutual cryptographic certificate authentication, edge firewalling, and lighthouse routing.
 
-- **[NetBird](https://github.com/netbirdio/netbird)** [![GitHub stars](https://img.shields.io/github/stars/netbirdio/netbird?style=social&color=white)](https://github.com/netbirdio/netbird/stargazers)  
+- **[NetBird](https://github.com/netbirdio/netbird)** [![GitHub_Stars](https://img.shields.io/github/stars/netbirdio/netbird?style=social&color=white)](https://github.com/netbirdio/netbird/stargazers)  
   Open-source WireGuard-based overlay network combining Zero Trust access controls, SSO/MFA integration, and peer-to-peer virtual edge routing.
 
-- **[OAuth2 Proxy](https://github.com/oauth2-proxy/oauth2-proxy)** [![GitHub stars](https://img.shields.io/github/stars/oauth2-proxy/oauth2-proxy?style=social&color=white)](https://github.com/oauth2-proxy/oauth2-proxy/stargazers)  
+- **[OAuth2 Proxy](https://github.com/oauth2-proxy/oauth2-proxy)** [![GitHub_Stars](https://img.shields.io/github/stars/oauth2-proxy/oauth2-proxy?style=social&color=white)](https://github.com/oauth2-proxy/oauth2-proxy/stargazers)  
   Lightweight open-source reverse proxy and static file server providing OIDC/OAuth2 authentication enforcement at the virtual network edge.
 
-- **[CrowdSec](https://github.com/crowdsecurity/crowdsec)** [![GitHub stars](https://img.shields.io/github/stars/crowdsecurity/crowdsec?style=social&color=white)](https://github.com/crowdsecurity/crowdsec/stargazers)  
+- **[CrowdSec](https://github.com/crowdsecurity/crowdsec)** [![GitHub_Stars](https://img.shields.io/github/stars/crowdsecurity/crowdsec?style=social&color=white)](https://github.com/crowdsecurity/crowdsec/stargazers)  
   Collaborative, behavior-based intrusion prevention and automated edge bouncer blocking across proxies and firewalls.
 
-- **[BunkerWeb](https://github.com/bunkerity/bunkerweb)** [![GitHub stars](https://img.shields.io/github/stars/bunkerity/bunkerweb?style=social&color=white)](https://github.com/bunkerity/bunkerweb/stargazers)  
+- **[BunkerWeb](https://github.com/bunkerity/bunkerweb)** [![GitHub_Stars](https://img.shields.io/github/stars/bunkerity/bunkerweb?style=social&color=white)](https://github.com/bunkerity/bunkerweb/stargazers)  
   Next-generation open-source Web Application Firewall (WAF) and secure edge reverse proxy integrating ModSecurity, crowd-sourced threat intelligence, and TLS automation.
 
-- **[Firezone](https://github.com/firezone/firezone)** [![GitHub stars](https://img.shields.io/github/stars/firezone/firezone?style=social&color=white)](https://github.com/firezone/firezone/stargazers)  
+- **[Firezone](https://github.com/firezone/firezone)** [![GitHub_Stars](https://img.shields.io/github/stars/firezone/firezone?style=social&color=white)](https://github.com/firezone/firezone/stargazers)  
   Open-source Zero Trust access platform built on WireGuard and Rust that replaces legacy VPNs with granular, identity-driven virtual gateway routing.
 
-- **[Boundary (HashiCorp)](https://github.com/hashicorp/boundary)** [![GitHub stars](https://img.shields.io/github/stars/hashicorp/boundary?style=social&color=white)](https://github.com/hashicorp/boundary/stargazers)  
+- **[Boundary (HashiCorp)](https://github.com/hashicorp/boundary)** [![GitHub_Stars](https://img.shields.io/github/stars/hashicorp/boundary?style=social&color=white)](https://github.com/hashicorp/boundary/stargazers)  
   Identity-based Zero Trust access management controller providing dynamic session brokering and virtual worker edges for private cloud hosts and services.
 
-- **[Suricata](https://github.com/OISF/suricata)** [![GitHub stars](https://img.shields.io/github/stars/OISF/suricata?style=social&color=white)](https://github.com/OISF/suricata/stargazers)  
+- **[Suricata](https://github.com/OISF/suricata)** [![GitHub_Stars](https://img.shields.io/github/stars/OISF/suricata?style=social&color=white)](https://github.com/OISF/suricata/stargazers)  
   High-speed inline Intrusion Prevention (IPS), TLS metadata extraction, and deep packet inspection at virtual edge gateways.
 
-- **[Pomerium](https://github.com/pomerium/pomerium)** [![GitHub stars](https://img.shields.io/github/stars/pomerium/pomerium?style=social&color=white)](https://github.com/pomerium/pomerium/stargazers)  
+- **[Pomerium](https://github.com/pomerium/pomerium)** [![GitHub_Stars](https://img.shields.io/github/stars/pomerium/pomerium?style=social&color=white)](https://github.com/pomerium/pomerium/stargazers)  
   Open-source identity-aware access proxy that acts as a Zero Trust enforcement point for internal web apps, APIs, and TCP services without a traditional VPN.
 
-- **[OPNsense](https://github.com/opnsense/core)** [![GitHub stars](https://img.shields.io/github/stars/opnsense/core?style=social&color=white)](https://github.com/opnsense/core/stargazers)  
+- **[OPNsense](https://github.com/opnsense/core)** [![GitHub_Stars](https://img.shields.io/github/stars/opnsense/core?style=social&color=white)](https://github.com/opnsense/core/stargazers)  
   Hardened FreeBSD-based open-source virtual firewall and routing platform featuring built-in IDS/IPS (Suricata), forward web proxy, WireGuard, and Zenarmor L7 inspection.
 
-- **[OpenZiti](https://github.com/openziti/ziti)** [![GitHub stars](https://img.shields.io/github/stars/openziti/ziti?style=social&color=white)](https://github.com/openziti/ziti/stargazers)  
+- **[OpenZiti](https://github.com/openziti/ziti)** [![GitHub_Stars](https://img.shields.io/github/stars/openziti/ziti?style=social&color=white)](https://github.com/openziti/ziti/stargazers)  
   Complete open-source Zero Trust networking platform offering programmable edge routers, virtual tunnellers, and application-embedded zero-trust overlays without open inbound ports.
 
-- **[Squid Proxy](https://github.com/squid-cache/squid)** [![GitHub stars](https://img.shields.io/github/stars/squid-cache/squid?style=social&color=white)](https://github.com/squid-cache/squid/stargazers)  
+- **[Squid Proxy](https://github.com/squid-cache/squid)** [![GitHub_Stars](https://img.shields.io/github/stars/squid-cache/squid?style=social&color=white)](https://github.com/squid-cache/squid/stargazers)  
   Battle-tested open-source caching and forward HTTP/HTTPS Secure Web Gateway proxy supporting SSL bump inspection, ACL filtering, and ICAP DLP integration.
 
-- **[Coraza WAF](https://github.com/corazawaf/coraza)** [![GitHub stars](https://img.shields.io/github/stars/corazawaf/coraza?style=social&color=white)](https://github.com/corazawaf/coraza/stargazers)  
+- **[Coraza WAF](https://github.com/corazawaf/coraza)** [![GitHub_Stars](https://img.shields.io/github/stars/corazawaf/coraza?style=social&color=white)](https://github.com/corazawaf/coraza/stargazers)  
   Enterprise-grade, Go-native OWASP Core Rule Set compatible Web Application Firewall library for edge proxies.
 
-- **[SPIFFE / SPIRE](https://github.com/spiffe/spire)** [![GitHub stars](https://img.shields.io/github/stars/spiffe/spire?style=social&color=white)](https://github.com/spiffe/spire/stargazers)  
+- **[SPIFFE / SPIRE](https://github.com/spiffe/spire)** [![GitHub_Stars](https://img.shields.io/github/stars/spiffe/spire?style=social&color=white)](https://github.com/spiffe/spire/stargazers)  
   Cryptographic workload identity attestation across multi-cloud and virtual service edge nodes.
 
-- **[Pangolin](https://github.com/fosrl/pangolin)** [![GitHub stars](https://img.shields.io/github/stars/fosrl/pangolin?style=social&color=white)](https://github.com/fosrl/pangolin/stargazers)  
+- **[Pangolin](https://github.com/fosrl/pangolin)** [![GitHub_Stars](https://img.shields.io/github/stars/fosrl/pangolin?style=social&color=white)](https://github.com/fosrl/pangolin/stargazers)  
   Self-hosted tunneled reverse proxy and identity-aware gateway designed to expose private network resources securely through a virtual cloud edge.
 
-- **[VyOS](https://github.com/vyos/vyos-1x)** [![GitHub stars](https://img.shields.io/github/stars/vyos/vyos-1x?style=social&color=white)](https://github.com/vyos/vyos-1x/stargazers)  
+- **[VyOS](https://github.com/vyos/vyos-1x)** [![GitHub_Stars](https://img.shields.io/github/stars/vyos/vyos-1x?style=social&color=white)](https://github.com/vyos/vyos-1x/stargazers)  
   Open-source network OS built on Debian Linux designed to run as a virtual edge router, firewall, and VPN concentrator across VMware, KVM, AWS, and Azure.
 
-- **[Kasm Workspaces (Community Edition)](https://github.com/kasmtech/KasmVNC)** [![GitHub stars](https://img.shields.io/github/stars/kasmtech/KasmVNC?style=social&color=white)](https://github.com/kasmtech/KasmVNC/stargazers)  
+- **[Kasm Workspaces (Community Edition)](https://github.com/kasmtech/KasmVNC)** [![GitHub_Stars](https://img.shields.io/github/stars/kasmtech/KasmVNC?style=social&color=white)](https://github.com/kasmtech/KasmVNC/stargazers)  
   Containerized streaming platform enabling self-hosted Remote Browser Isolation (RBI) and ephemeral virtual desktops to neutralize web-borne threats.
 
-- **[WireGuard (`wireguard-go`)](https://github.com/WireGuard/wireguard-go)** [![GitHub stars](https://img.shields.io/github/stars/WireGuard/wireguard-go?style=social&color=white)](https://github.com/WireGuard/wireguard-go/stargazers)  
+- **[WireGuard (`wireguard-go`)](https://github.com/WireGuard/wireguard-go)** [![GitHub_Stars](https://img.shields.io/github/stars/WireGuard/wireguard-go?style=social&color=white)](https://github.com/WireGuard/wireguard-go/stargazers)  
   Modern, high-performance cryptographic tunnel protocol serving as the underlying transport primitive for custom virtual security service edges.
 
 
@@ -184,4 +184,13 @@ Thank you for exploring **Awesome Virtual Security Service Edge**! If you find t
 
 <a href="https://github.com/sponsors/ishandutta2007">
   <img src="https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-ff69b4?style=for-the-badge&logo=github-sponsors&logoColor=white" alt="Sponsor on GitHub" />
+</a>
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Virtual-Security-Service-Edge&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Virtual-Security-Service-Edge_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Virtual-Security-Service-Edge_growth.svg">
+  </picture>
 </a>
